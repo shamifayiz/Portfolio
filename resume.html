@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shamima M — Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --emerald: #123c35;
+      --brass: #b07d35;
+      --ink: #161f1d;
+      --muted: #51605b;
+      --border: #dfe4e1;
+      --bg: #f3f1ec;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      padding: 28px 16px 48px;
+    }
+
+    .toolbar {
+      max-width: 820px;
+      margin: 0 auto 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .toolbar a,
+    .toolbar button {
+      font: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 9px 18px;
+      border-radius: 999px;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid rgba(18, 60, 53, 0.2);
+      background: #fff;
+      color: var(--emerald);
+      transition: background 0.2s ease;
+    }
+
+    .toolbar button.primary {
+      background: var(--emerald);
+      color: #fff;
+      border-color: var(--emerald);
+    }
+
+    .toolbar a:hover { background: #e8efec; }
+    .toolbar button.primary:hover { background: #1b544a; }
+
+    .sheet {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 42px 46px;
+      box-shadow: 0 14px 40px rgba(18, 60, 53, 0.08);
+    }
+
+    .header {
+      border-bottom: 2px solid var(--emerald);
+      padding-bottom: 18px;
+      margin-bottom: 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    h1 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 2rem;
+      font-weight: 600;
+      color: var(--emerald);
+      line-height: 1.1;
+    }
+
+    .subtitle {
+      margin-top: 6px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--brass);
+      letter-spacing: 0.02em;
+    }
+
+    .contact {
+      text-align: right;
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    .section {
+      margin-bottom: 20px;
+    }
+
+    .section:last-child { margin-bottom: 0; }
+
+    h2 {
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--emerald);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 5px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 13px;
+      color: #2b3532;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .col-title {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    ul {
+      padding-left: 16px;
+      font-size: 12px;
+      color: #36423e;
+      display: grid;
+      gap: 4px;
+    }
+
+    .skills-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      font-size: 12.5px;
+    }
+
+    .skills-row strong {
+      display: block;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .note {
+      margin-top: 16px;
+      padding: 8px 12px;
+      background: #f8f2e6;
+      border-left: 3px solid var(--brass);
+      font-size: 11px;
+      color: #6b4c1e;
+    }
+
+    @media (max-width: 640px) {
+      .sheet { padding: 28px 22px; }
+      .contact { text-align: left; }
+      .grid-3, .skills-row { grid-template-columns: 1fr; }
+    }
+
+    @page {
+      size: A4;
+      margin: 12mm;
+    }
+
+    @media print {
+      body { background: #fff; padding: 0; }
+      .toolbar, .note { display: none !important; }
+      .sheet {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+        max-width: none;
+        border-radius: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html">&larr; Back to Portfolio</a>
+    <button class="primary" type="button" onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <article class="sheet">
+    <header class="header">
+      <div>
+        <h1>Shamima M</h1>
+        <p class="subtitle">CRM Professional | Finance Operations | Customer Support</p>
+      </div>
+      <div class="contact">
+        <div>Chennai, Tamil Nadu, India</div>
+        <div>shamifayiz9@gmail.com</div>
+        <div>Ph: 8610388017</div>
+      </div>
+    </header>
+
+    <section class="section">
+      <h2>Professional Summary</h2>
+      <p>
+        Dedicated and motivated professional with experience in Customer Relationship Management (CRM), Finance Operations, and Customer Support. Strong skills in managing client relationships, understanding customer requirements, resolving queries, coordinating business activities, and providing effective solutions. Focused on improving customer satisfaction and supporting organisational growth through effective communication and relationship management.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>Core Experience Areas</h2>
+      <div class="grid-3">
+        <div>
+          <p class="col-title">CRM Management</p>
+          <ul>
+            <li>Managing customer relationships</li>
+            <li>Client onboarding &amp; follow-ups</li>
+            <li>Tracking daily client progress</li>
+            <li>Understanding requirements</li>
+            <li>Handling queries &amp; complaints</li>
+            <li>Building long-term relationships</li>
+            <li>Upselling products &amp; services</li>
+            <li>Collecting feedback &amp; testimonials</li>
+          </ul>
+        </div>
+        <div>
+          <p class="col-title">Finance Operations</p>
+          <ul>
+            <li>Financial transaction coordination</li>
+            <li>Payment tracking &amp; follow-ups</li>
+            <li>Invoice &amp; billing coordination</li>
+            <li>Maintaining financial records</li>
+            <li>Payment status updates</li>
+            <li>Customer payment support</li>
+            <li>Resolving payment-related issues</li>
+          </ul>
+        </div>
+        <div>
+          <p class="col-title">Customer Support</p>
+          <ul>
+            <li>Handling calls &amp; messages</li>
+            <li>Providing timely solutions</li>
+            <li>Resolving customer complaints</li>
+            <li>Maintaining satisfaction</li>
+            <li>Following up with customers</li>
+            <li>Product &amp; service guidance</li>
+            <li>Internal team coordination</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Skills &amp; Tools</h2>
+      <div class="skills-row">
+        <div>
+          <strong>Professional Skills</strong>
+          <span>CRM Management · Customer Relationship · Finance Coordination · Customer Support · Client Communication · Problem Solving · Sales &amp; Upselling</span>
+        </div>
+        <div>
+          <strong>Tools &amp; Technical Skills</strong>
+          <span>Canva · CapCut · MS Excel · Google Workspace · Meta Ads · Website Development · AI Tools</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Key Achievements</h2>
+      <ul>
+        <li>Successfully managed customer relationships across <strong>[X]+</strong> accounts with consistent follow-through.</li>
+        <li>Improved customer communication and follow-up timeliness by <strong>[XX]%</strong>.</li>
+        <li>Supported smooth onboarding for <strong>[X]+</strong> new customers.</li>
+        <li>Resolved customer issues and payment inquiries through timely assistance.</li>
+        <li>Contributed positively to customer satisfaction and testimonial collection.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>Education</h2>
+      <ul>
+        <li><strong>[Degree / Qualification]</strong> — [Institution Name], [Year]</li>
+      </ul>
+    </section>
+
+    <p class="note">
+      Replace bracketed placeholders with your education details, exact metrics, and actual performed finance activities before sharing or exporting to PDF.
+    </p>
+  </article>
+</body>
+</html>
